@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'flowbite';
+
+
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --orange :  #FF8000;
+  --bleufonce : #0c0e26;
+
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+ul,ol {
+    list-style: none;
+}
+
+
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Verdana', 'Arial', sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  background-color: #1a102c		;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+.space-welcome {
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.5),
+      rgba(255, 255, 255, 0.5)
+    ),
+    linear-gradient(90deg, #ffffff, #ffffff);
+  background-blend-mode: normal, screen;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.whitetext  {
+
+   background: linear-gradient(90deg, #ffffff, #f8f8f8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
+}
+
+.orangetext {
+  background: linear-gradient(90deg, #ff8000, #ffaa00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+.shadow-box {
+  box-shadow: 0 0 60px rgba(164, 143, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+}
+.fleche {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-right: 3px solid orange;
+  border-bottom: 3px solid orange;
+  transform: rotate(-45deg);
+  margin-left: 8px;
+  margin-top: 3px;
+}
+
+
+.barreorange {
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: orange;
+  margin: 16px 0;
+  border-radius: 2px;
+}
+
+
+.space-box {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.25));
+  box-shadow:
+    0 4px 30px rgba(0, 0, 0, 0.4), inset 0 0 20px rgba(112, 66, 248, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  gap: 3rem;
+}
+.wrapform {
+  max-width: 500px;width: 100%;margin: 2rem auto;
+}
+
